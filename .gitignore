@@ -39,3 +39,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+test-nextjs-agent-firebase-adminsdk-fbsvc-4fc13e75e9.json
